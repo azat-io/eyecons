@@ -555,6 +555,20 @@ export let fileIcons: FileIcon[] = [
   },
   {
     files: [
+      '.mootantrc',
+      '.mootantrc.json',
+      'mootant.config.js',
+      'mootant.config.cjs',
+      'mootant.config.mjs',
+      'mootant.config.ts',
+      'mootant.config.cts',
+      'mootant.config.mts',
+    ],
+    name: 'Mootant',
+    id: 'mootant',
+  },
+  {
+    files: [
       '.nano-staged.js',
       'nano-staged.js',
       '.nano-staged.cjs',
