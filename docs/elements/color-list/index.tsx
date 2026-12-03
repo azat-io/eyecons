@@ -1,6 +1,6 @@
 import { component$ } from '@builder.io/qwik'
 
-import { colorNames } from '../../utils/update-css-variables'
+import { colorNames } from '../../utils/update-theme-css-variables'
 import { ColorItem } from '../color-item'
 import styles from './index.module.css'
 

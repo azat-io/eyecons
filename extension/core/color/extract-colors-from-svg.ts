@@ -141,7 +141,7 @@ function extractColorsFromCssProperties(
       continue
     }
 
-    let propertyMatch = cssMatch[0].match(/(?<propertyName>[^:]+):/u)
+    let propertyMatch = /(?<propertyName>[^:]+):/u.exec(cssMatch[0])
     let property = propertyMatch?.groups?.['propertyName']?.trim()
 
     if (property) {

@@ -13,7 +13,7 @@ import { isDev } from '@builder.io/qwik/build'
 
 import type { ThemeSource } from '../../../extension/types/theme'
 
-import { updateThemeCSSVariables } from '../../utils/update-css-variables'
+import { updateThemeCSSVariables } from '../../utils/update-theme-css-variables'
 
 export let ThemeContext = createContextId<Signal<string>>('docs.theme-context')
 
