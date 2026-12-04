@@ -47,6 +47,9 @@
     "cspell": {
       "#f5ec00": "#fabd2f"
     },
+    "docker": {
+      "#6172ff": "#b16286"
+    },
     "editorconfig": {
       "#6caaaa": "#83a598"
     },

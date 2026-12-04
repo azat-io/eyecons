@@ -44,8 +44,8 @@ importers:
         specifier: ^1.2.1
         version: 1.2.1(typescript@6.0.3)
       '@builder.io/qwik':
-        specifier: 1.20.4
-        version: 1.20.4(vite@7.3.1(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1))
+        specifier: 1.20.1
+        version: 1.20.1(vite@7.3.1(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1))
       '@builder.io/qwik-city':
         specifier: 1.20.4
         version: 1.20.4(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.69.3)(supports-color@11.0.0)(typescript@6.0.3)
@@ -384,8 +384,8 @@ packages:
     resolution: {integrity: sha512-6nB4S6Rympzw06kumMiSISOf2eg/ktY6yVhVJxkdowosktJc76wZx5di8RM6nywPxrchkdzE5oupJ3sBZ+h63g==}
     engines: {node: '>=16.8.0 <18.0.0 || >=18.11'}
 
-  '@builder.io/qwik@1.20.4':
-    resolution: {integrity: sha512-DArNLx+z0P6eCTH66Akj3/qqTciPJ/jujzQVTxC+lxDRnd2GxYfqfpHBiMod+5XU81dtgzLHRCUf7ClF7FJmUA==}
+  '@builder.io/qwik@1.20.1':
+    resolution: {integrity: sha512-6iig3OVQEWm0w1icVv1XqpxxNCORqQ9dyxIQSxGoAgI3qjJcBN9C+yALwJdJEPQMF8rH/Rw/rmgKzBiFTUs3pQ==}
     engines: {node: '>=16.8.0 <18.0.0 || >=18.11'}
     hasBin: true
     peerDependencies:
@@ -8475,7 +8475,7 @@ snapshots:
       - tsx
       - typescript
 
-  '@builder.io/qwik@1.20.4(vite@7.3.1(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1))':
+  '@builder.io/qwik@1.20.1(vite@7.3.1(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1))':
     dependencies:
       csstype: 3.2.4
       launch-editor: 2.14.2

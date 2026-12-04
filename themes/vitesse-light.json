@@ -42,6 +42,9 @@
     "browserslist": {
       "#ffd539": "#bda437"
     },
+    "docker": {
+      "#6172ff": "#5a6aa6"
+    },
     "env": {
       "#59727e": "#296aa3"
     },
