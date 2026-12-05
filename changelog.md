@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.20.0
+
+[compare changes](https://github.com/azat-io/eyecons/compare/v1.19.0...v1.20.0)
+
+### 🚀 Features
+
+- Add mootant icon
+  ([6692aa1](https://github.com/azat-io/eyecons/commit/6692aa1))
+- Update docker icon
+  ([77c695d](https://github.com/azat-io/eyecons/commit/77c695d))
+
+### ❤️ Contributors
+
+- Azat S. ([@azat-io](https://github.com/azat-io))
+
 ## v1.19.0
 
 [compare changes](https://github.com/azat-io/eyecons/compare/v1.18.0...v1.19.0)
